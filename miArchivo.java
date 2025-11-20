@@ -1,13 +1,13 @@
 public class miArchivo {
 
     public static void main(String[] args) {
-        System.out.println("¡Hola, mundo desde Java!");
+        System.out.println("¡Hola, mundo!");
         saludar("nombre");
         sumar(5, 3);
     }
 
     public static void saludar(String nombre) {
-        System.out.println("Hola, " + nombre + ". ¡Bienvenida al ejercicio de Git y GitHub!");
+        System.out.println("Hola, " + nombre + ". ¡Bienvenida al laboratorio de Git y GitHub!");
     }
 
     public static void sumar(int a, int b) { 
